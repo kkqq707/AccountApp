@@ -1,0 +1,239 @@
+<resources>
+    <string name="app_name">个人记账本</string>
+    <string name="app_subtitle">记录每一笔小确幸</string>
+    <string name="total_expense_label">本月总支出</string>
+    <string name="total_balance_label">本月结余</string>
+    <string name="total_income_label">本月收入</string>
+    <string name="bill_count_format">已记录 %d 笔账单</string>
+    <string name="home_income_label">收入 ¥%s</string>
+    <string name="home_expense_label">支出 ¥%s</string>
+    <string name="type_income">收入</string>
+    <string name="type_expense">支出</string>
+    <string name="type_all">全部</string>
+    <string name="detail_type_label">类型</string>
+    <string name="label_type">类型</string>
+    <string name="title_add_income">添加收入</string>
+    <string name="title_add_expense">添加支出</string>
+    <string name="btn_save_income">保存收入</string>
+    <string name="btn_save_expense">保存支出</string>
+    <string name="stats_income_label">统计总收入</string>
+    <string name="stats_expense_label">统计总支出</string>
+    <string name="stats_balance_label">结余</string>
+    <string name="section_income_stats">分类收入占比</string>
+    <string name="section_expense_stats">分类支出占比</string>
+    <string name="no_income_stats">暂无收入统计</string>
+    <string name="no_expense_stats">暂无支出统计</string>
+    <string name="filter_total_label_income">筛选总收入</string>
+    <string name="filter_total_label_expense">筛选总支出</string>
+    <string name="filter_total_label_all">筛选合计</string>
+    <string name="income_balance_format" formatted="false">收入 ¥%s    支出 ¥%s</string>
+    <string name="mine_income_label">本月收入</string>
+    <string name="mine_expense_label">本月支出</string>
+    <string name="mine_balance_label">本月结余</string>
+    <string name="mine_total_bills">总账单数</string>
+    <string name="hint_amount">输入金额</string>
+    <string name="hint_note">添加备注，可选</string>
+    <string name="btn_save">保存</string>
+    <string name="btn_cancel">取消</string>
+    <string name="confirm_delete_title">确认删除</string>
+    <string name="confirm_delete_message">确定删除这笔账单吗？</string>
+    <string name="confirm_delete_yes">删除</string>
+    <string name="confirm_delete_no">取消</string>
+    <string name="toast_amount_required">请输入金额</string>
+    <string name="toast_amount_invalid">金额必须大于 0</string>
+    <string name="toast_add_success">添加成功</string>
+    <string name="toast_delete_success">已删除</string>
+    <string name="category_dining">餐饮</string>
+    <string name="category_shopping">购物</string>
+    <string name="category_transport">交通</string>
+    <string name="category_entertainment">娱乐</string>
+    <string name="category_other">其他</string>
+    <string name="label_category">类别</string>
+    <string name="title_add_bill">添加支出</string>
+    <string name="title_bill_detail">账单详情</string>
+    <string name="empty_list_title">暂无账单</string>
+    <string name="empty_list_hint">点击右下角 + 添加一笔吧</string>
+    <string name="empty_filtered_title">当前筛选条件下暂无账单</string>
+    <string name="image_selected">已选择图片</string>
+    <string name="no_image">无图片凭证</string>
+    <string name="image_load_failed">图片无法加载</string>
+    <string name="no_note">无备注</string>
+    <string name="select_image">选择图片凭证</string>
+    <string name="section_filter">筛选账单</string>
+    <string name="section_stats">分类统计</string>
+    <string name="section_bills">账单列表</string>
+    <string name="bill_count_suffix">共 %d 笔</string>
+    <string name="no_stats_data">暂无统计数据</string>
+    <string name="filter_all">全部</string>
+    <string name="filter_all_months">全部月份</string>
+    <string name="quick_income">收入</string>
+    <string name="quick_expense">支出</string>
+    <string name="quick_stats">统计</string>
+    <string name="quick_budget">预算</string>
+    <string name="quick_budget_unavailable">预算功能待开发</string>
+    <string name="detail_category_label">分类</string>
+    <string name="detail_amount_label">金额</string>
+    <string name="detail_date_label">时间</string>
+    <string name="detail_note_label">备注</string>
+    <string name="detail_image_label">图片凭证</string>
+    <string name="close">关闭</string>
+    <string name="recent_bills_title">最近账单</string>
+    <string name="recent_bills_empty">暂无账单，点击添加记录第一笔</string>
+    <string name="title_bill_list">账单列表</string>
+    <string name="title_statistics">分类统计</string>
+    <string name="filter_total_label">筛选总支出</string>
+    <string name="stats_total_label">统计总支出</string>
+    <string name="label_month">月份</string>
+    <string name="nav_home">首页</string>
+    <string name="nav_bills">账单</string>
+    <string name="nav_stats">统计</string>
+    <string name="nav_mine">我的</string>
+    <string name="nav_add">添加</string>
+    <string name="view_all">查看全部</string>
+    <string name="section_category_stats">分类支出占比</string>
+    <string name="no_stats_data_home">暂无统计数据</string>
+    <string name="label_this_month">本月</string>
+    <string name="mine_not_available">我的页面待开发</string>
+    <string name="has_image_badge">📷 有凭证</string>
+
+    <!-- Budget -->
+    <string name="title_budget">预算管理</string>
+    <string name="budget_month_label">本月预算</string>
+    <string name="budget_spent_label">本月已支出</string>
+    <string name="budget_remaining_label">本月剩余</string>
+    <string name="budget_not_set">暂未设置预算</string>
+    <string name="budget_good">预算使用良好</string>
+    <string name="budget_warning">预算即将用完</string>
+    <string name="budget_over">已超出预算</string>
+    <string name="budget_modify">修改预算</string>
+    <string name="budget_set_hint">请输入本月预算金额</string>
+    <string name="budget_confirm">确定</string>
+    <string name="budget_cancel">取消</string>
+    <string name="budget_saved">预算已设置</string>
+    <string name="budget_prefs">budget_prefs</string>
+    <string name="budget_key">monthly_budget</string>
+
+    <!-- Search -->
+    <string name="search_hint">搜索备注、分类或金额</string>
+    <string name="search_no_result">没有找到相关账单</string>
+    <string name="search_no_result_hint">换个关键词试试</string>
+
+    <!-- Date filter -->
+    <string name="date_filter_today">今日</string>
+    <string name="date_filter_week">本周</string>
+    <string name="date_filter_month">本月</string>
+    <string name="date_filter_all">全部</string>
+
+    <!-- Edit bill -->
+    <string name="title_edit_income">编辑收入</string>
+    <string name="title_edit_expense">编辑支出</string>
+    <string name="btn_save_edit">保存修改</string>
+    <string name="btn_edit">编辑</string>
+    <string name="btn_delete">删除</string>
+    <string name="toast_edit_success">修改已保存</string>
+    <string name="confirm_delete_text">删除后无法恢复，确定要删除吗？</string>
+
+    <!-- Date picker -->
+    <string name="label_date">日期</string>
+    <string name="hint_date">选择日期</string>
+
+    <!-- Amount validation -->
+    <string name="toast_amount_zero">金额不能为0</string>
+    <string name="toast_amount_format">请输入正确金额</string>
+
+    <!-- Mine page entries -->
+    <string name="mine_budget">预算管理</string>
+    <string name="mine_budget_desc">设置每月预算，控制支出</string>
+    <string name="mine_data_overview">数据概览</string>
+    <string name="mine_data_overview_desc">查看所有账目汇总</string>
+    <string name="mine_about">关于应用</string>
+    <string name="mine_about_desc">版本信息与功能介绍</string>
+    <string name="mine_clear_data">清空测试数据</string>
+    <string name="mine_clear_data_desc">删除所有账单数据</string>
+
+    <!-- Data overview -->
+    <string name="title_data_overview">数据概览</string>
+    <string name="overview_total_income">总收入</string>
+    <string name="overview_total_expense">总支出</string>
+    <string name="overview_balance">总结余</string>
+    <string name="overview_bill_count">总账单数</string>
+    <string name="overview_voucher_count">图片凭证数</string>
+    <string name="overview_voucher_unit">张</string>
+    <string name="overview_bill_unit">笔</string>
+
+    <!-- About dialog -->
+    <string name="about_title">关于应用</string>
+    <string name="about_app_name">个人记账本</string>
+    <string name="about_version">版本 1.0</string>
+    <string name="about_desc">记录每一笔小确幸</string>
+    <string name="about_close">关闭</string>
+
+    <!-- Clear data -->
+    <string name="confirm_clear_title">确认清空</string>
+    <string name="confirm_clear_message">确定要清空所有账单数据吗？此操作不可恢复。</string>
+    <string name="confirm_clear_yes">清空</string>
+    <string name="toast_cleared">数据已清空</string>
+
+    <!-- Stats enhanced -->
+    <string name="stats_monthly_income">本月收入</string>
+    <string name="stats_monthly_expense">本月支出</string>
+    <string name="stats_monthly_balance">本月结余</string>
+    <string name="stats_monthly_bill_count">本月账单数</string>
+    <string name="stats_top_expense">本月花得最多</string>
+    <string name="stats_no_data">暂无统计数据</string>
+    <string name="stats_bill_count_format">本月 %d 笔账单</string>
+
+    <!-- Empty states -->
+    <string name="empty_home_title">暂无账单</string>
+    <string name="empty_home_hint">点击添加，记录第一笔收入或支出</string>
+    <string name="empty_home_btn">去添加</string>
+
+    <!-- Data Management -->
+    <string name="title_data_manage">数据管理</string>
+    <string name="data_overview">本地数据概览</string>
+    <string name="data_bill_count">账单数量</string>
+    <string name="data_category_count">分类数量</string>
+    <string name="data_total_income">累计收入</string>
+    <string name="data_total_expense">累计支出</string>
+    <string name="data_storage">存储方式：本地 SQLite</string>
+    <string name="csv_export">导出账单 CSV</string>
+    <string name="csv_export_desc">将账单数据导出为 CSV 文件</string>
+    <string name="btn_csv_export">导出账单 CSV</string>
+    <string name="db_backup">数据库备份</string>
+    <string name="db_backup_desc">备份当前数据库到本地文件</string>
+    <string name="btn_backup">备份数据库</string>
+    <string name="db_restore">从备份恢复</string>
+    <string name="db_restore_desc">选择备份文件恢复数据库</string>
+    <string name="btn_restore">从备份恢复</string>
+    <string name="danger_zone">危险操作</string>
+    <string name="danger_zone_desc">清空所有账单、预算和自定义分类</string>
+    <string name="btn_clear_data">清空所有数据</string>
+    <string name="toast_csv_export_success">CSV 导出成功</string>
+    <string name="toast_csv_export_failed">CSV 导出失败</string>
+    <string name="toast_backup_success">数据库备份成功</string>
+    <string name="toast_backup_failed">数据库备份失败</string>
+    <string name="toast_restore_success">数据库恢复成功，请重新打开 App</string>
+    <string name="toast_restore_failed">数据库恢复失败</string>
+    <string name="toast_db_not_exist">数据库文件不存在</string>
+    <string name="confirm_restore_title">恢复备份</string>
+    <string name="confirm_restore_message">恢复备份会覆盖当前本地数据，此操作不可撤销。是否继续？</string>
+    <string name="confirm_restore_yes">确认恢复</string>
+    <string name="confirm_clear_title2">再次确认</string>
+    <string name="confirm_clear_message2">请再次确认，所有本地数据将被删除。</string>
+    <string name="confirm_clear_message_full">此操作会删除所有账单、预算和自定义分类，且不可恢复。建议先备份数据库。</string>
+    <string name="confirm_clear_yes2">确认清空</string>
+    <string name="toast_clear_failed">清空数据失败</string>
+    <string name="toast_cannot_read_file">无法读取备份文件</string>
+    <string name="toast_file_empty">备份文件为空</string>
+
+    <!-- Calendar -->
+    <string name="title_calendar">账单日历</string>
+    <string name="calendar_monthly_income">月收入</string>
+    <string name="calendar_monthly_expense">月支出</string>
+    <string name="calendar_monthly_balance">月结余</string>
+    <string name="calendar_days">记账天数</string>
+    <string name="calendar_select_date">请选择日期</string>
+    <string name="calendar_no_bills">当天暂无账单</string>
+    <string name="entry_calendar">账单日历</string>
+    <string name="entry_calendar_desc">查看每日账单摘要</string>
+</resources>
